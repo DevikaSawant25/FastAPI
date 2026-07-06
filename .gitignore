@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+*.db
+*.sqlite3
+
+# Ignore virtualenv files except for our code
+/fastapienv/*
+!/fastapienv/TodoApp/
+!/fastapienv/books.py
+!/fastapienv/books2.py
